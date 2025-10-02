@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily List Reminder</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="voice_add">Voice Add</string>
+    <string name="listening">Listening...</string>
+    <string name="daily_reminder_title">Daily Reminder</string>
+    <string name="daily_reminder_message">Review or add to your daily list.</string>
+    <string name="permission_required">Microphone permission is required for voice input</string>
+</resources>
